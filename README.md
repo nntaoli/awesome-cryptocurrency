@@ -54,6 +54,7 @@
   * [在MacBook Touch Bar显示加密货币价格] https://github.com/T-Pham/CoinPriceBar
   * [下载币安k线历史数据的一个小程序] https://github.com/nntaoli-project/download_binance_kline_history
   * [一个独立bitcoin 私钥公钥地址生成器] https://github.com/vsergeev/btckeygenie
+  * [TON Omniston AI Guard：零依赖 TON DeFi 签名前风控护栏，支持 STON.fi Omniston 与 swap.coffee 跨聚合器报价滑点核验、Jetton 权限审计及 5 工具只读 MCP 服务] https://github.com/xgbtxy/ton-omniston-ai-guard
 
 7. 加密货币开源交易所
   * [数字货币现货交易所] https://github.com/gitbitex/gitbitex-spot
