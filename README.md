@@ -40,6 +40,7 @@
   * [ BCH] https://github.com/Bitcoin-ABC/bitcoin-abc
   * [ BSV] https://github.com/bitcoin-sv/bitcoin-sv
   * [莱特币LTC] https://github.com/litecoin-project/litecoin
+  * [Shbeeb Coin SHBC，GPU矩阵乘法工作量证明 + 训练证明 (Bitcoin Core fork, GPU matrix-multiplication PoW + proof of training)] https://github.com/shbeebsloan-cyber/shbeeb-chain
   * [EOS] https://github.com/EOSIO/eos
   * [波场TRX] https://github.com/tronprotocol/java-tron
   * [ATOM]https://github.com/cosmos/cosmos-sdk
