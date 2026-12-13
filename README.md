@@ -44,6 +44,7 @@
   * [波场TRX] https://github.com/tronprotocol/java-tron
   * [ATOM]https://github.com/cosmos/cosmos-sdk
   * [viabtc开源矿池] https://github.com/viabtc/viabtc_mining_server
+  * [Holosol SuperRPC & FTL 多链 x402 JSON-RPC 与 Solana DeFi MCP 基础设施] https://github.com/staccDOTsol/holosol-iaas
 
 5. 加密货币开源钱包
   * [比特币钱包] https://github.com/bitcoin-wallet/bitcoin-wallet
