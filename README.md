@@ -54,6 +54,7 @@
   * [在MacBook Touch Bar显示加密货币价格] https://github.com/T-Pham/CoinPriceBar
   * [下载币安k线历史数据的一个小程序] https://github.com/nntaoli-project/download_binance_kline_history
   * [一个独立bitcoin 私钥公钥地址生成器] https://github.com/vsergeev/btckeygenie
+  * [CoinTrackr 加密货币资产追踪工具的开源只读交易所/钱包连接器 (MIT)，网站 cointrackr.com 免费、无需注册] https://github.com/Cointrackr/cointrackr-connectors
 
 7. 加密货币开源交易所
   * [数字货币现货交易所] https://github.com/gitbitex/gitbitex-spot
