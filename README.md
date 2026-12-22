@@ -40,6 +40,7 @@
   * [ BCH] https://github.com/Bitcoin-ABC/bitcoin-abc
   * [ BSV] https://github.com/bitcoin-sv/bitcoin-sv
   * [莱特币LTC] https://github.com/litecoin-project/litecoin
+  * [Nano XNO 无手续费、秒级确认的支付网络节点] https://github.com/nanocurrency/nano-node
   * [EOS] https://github.com/EOSIO/eos
   * [波场TRX] https://github.com/tronprotocol/java-tron
   * [ATOM]https://github.com/cosmos/cosmos-sdk
