@@ -44,6 +44,7 @@
   * [波场TRX] https://github.com/tronprotocol/java-tron
   * [ATOM]https://github.com/cosmos/cosmos-sdk
   * [viabtc开源矿池] https://github.com/viabtc/viabtc_mining_server
+  * [NyxSynth Go 1.27 零依赖后量子密码 (FIPS 203/204) 与 HTTP 402 结算基准及 TLA+ 形式化验证] https://github.com/NyxSynth/nyxsynth-pqc-x402-bench
 
 5. 加密货币开源钱包
   * [比特币钱包] https://github.com/bitcoin-wallet/bitcoin-wallet
