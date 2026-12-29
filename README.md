@@ -49,6 +49,7 @@
   * [比特币钱包] https://github.com/bitcoin-wallet/bitcoin-wallet
   * [比特币HD钱包bip39] https://github.com/spesmilo/electrum
   * [比特币HD钱包] https://github.com/bither/bither-android (可以拿来搭建冷钱包，强烈推荐)
+  * [Fluid] https://fluidwallet.dpdns.org/ (开源、非托管、仅助记词的多链钱包，支持跨链兑换与闪电网络)
 
 6. 实用的小工具
   * [在MacBook Touch Bar显示加密货币价格] https://github.com/T-Pham/CoinPriceBar
