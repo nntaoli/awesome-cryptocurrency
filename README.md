@@ -44,6 +44,7 @@
   * [波场TRX] https://github.com/tronprotocol/java-tron
   * [ATOM]https://github.com/cosmos/cosmos-sdk
   * [viabtc开源矿池] https://github.com/viabtc/viabtc_mining_server
+  * [Block Zero (BLOZ)，基于 Bitcoin Core v31 的 RandomX CPU 挖矿币，2100 万上限，无预挖] https://github.com/Rexemre/blockzero-core
 
 5. 加密货币开源钱包
   * [比特币钱包] https://github.com/bitcoin-wallet/bitcoin-wallet
